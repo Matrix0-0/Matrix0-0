@@ -86,12 +86,11 @@ Focused on offensive security, vulnerability research and responsible disclosure
 ## Contribution Activity
 
 <!-- After the workflow succeeds, remove the comment markers below. -->
-<!--
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Matrix0-0/Matrix0-0/output/snake-dark.svg" />
   <img width="100%" src="https://raw.githubusercontent.com/Matrix0-0/Matrix0-0/output/snake-light.svg" alt="Contribution animation" />
 </picture>
--->
 
 ## Connect
 
